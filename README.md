@@ -95,71 +95,188 @@ Comme n doit être naturel : **n = 10**
 
 ## Exercice 4 — Nombres périodiques et fractions
 
-Parfait 👌, je comprends ta confusion, je vais détailler **très lentement** ce passage.
+# Transformer un nombre décimal périodique en fraction
 
-On veut transformer le nombre **décimal périodique** (x = 8,333...) (où le chiffre 3 se répète indéfiniment) en **fraction**.
+## Exemple principal : x = 8,333...
 
----
+On veut transformer le nombre **décimal périodique** x = 8,333... (où le chiffre 3 se répète indéfiniment) en **fraction**.
 
-### Étape 1 : poser l’égalité
+### Étape 1 : Poser l'égalité
 
 On écrit :
-[
-x = 8,3333... \quad (\text{3 se répète à l’infini})
-]
+```
+x = 8,3333...  (3 se répète à l'infini)
+```
 
----
+### Étape 2 : Multiplier par 10
 
-### Étape 2 : multiplier par 10
-
-Comme la période est **1 chiffre** (le "3"), on multiplie par (10) :
-[
+Comme la période est **1 chiffre** (le "3"), on multiplie par **10** :
+```
 10x = 83,3333...
-]
+```
 
----
-
-### Étape 3 : faire la soustraction
+### Étape 3 : Faire la soustraction
 
 On soustrait les deux équations :
-
-[
+```
 10x - x = 83,3333... - 8,3333...
-]
+```
 
-Le résultat du côté droit est (75).
-Donc :
-[
+**Observation importante :** Les parties périodiques (,3333...) **s'annulent** !
+
+Le résultat du côté droit est **75**. Donc :
+```
 9x = 75
-]
+```
+
+### Étape 4 : Résoudre
+
+```
+x = 75/9
+```
+
+On simplifie en divisant numérateur et dénominateur par 3 :
+```
+x = 25/3
+```
+
+### ✅ Conclusion
+
+```
+8,3333... = 25/3
+```
 
 ---
 
-### Étape 4 : résoudre
+## 👉 La logique
 
-[
-x = \frac{75}{9}
-]
+**Multiplier par 10 "aligne" les parties périodiques pour pouvoir les faire disparaître par soustraction.**
 
-On simplifie en divisant par 3 :
-[
-x = \frac{25}{3}
-]
+Quand on fait `10x - x`, les ",3333..." se trouvent au même endroit dans les deux nombres, donc ils disparaissent !
 
 ---
 
-✅ Donc :
-[
-8,3333... = \frac{25}{3}
-]
+## Exemple plus simple : 0,333...
+
+Pour bien comprendre **pourquoi ça marche**, regardons un exemple encore plus simple.
+
+### Étape par étape
+
+**On veut transformer :** x = 0,333...
+
+#### 1. Poser l'égalité
+```
+x = 0,3333...
+```
+
+#### 2. Multiplier par 10
+```
+10x = 3,3333...
+```
+
+#### 3. Soustraire
+```
+10x - x = 3,3333... - 0,3333...
+9x = 3
+```
+
+#### 4. Résoudre
+```
+x = 3/9 = 1/3
+```
+
+### ✅ Résultat
+
+```
+0,3333... = 1/3
+```
 
 ---
 
-👉 La logique : multiplier par 10 "aligne" les parties périodiques pour pouvoir les faire disparaître par soustraction.
+## Pourquoi multiplier par 10, 100 ou 1000 ?
+
+| Période | Longueur | Multiplier par | Exemple |
+|---------|----------|----------------|---------|
+| 0,3̄ | 1 chiffre | **10** | 0,333... |
+| 0,2̄3̄ | 2 chiffres | **100** | 0,232323... |
+| 0,1̄8̄5̄ | 3 chiffres | **1000** | 0,185185... |
+
+**Règle :** On multiplie par 10^n où n = nombre de chiffres dans la période.
 
 ---
 
-Veux-tu que je refasse **avec un exemple plus simple** comme (0,333...), pour bien voir pourquoi ça marche ?
+## Exemple avec période de 2 chiffres : 0,232323...
+
+### Solution complète
+
+```
+z = 0,232323...
+100z = 23,232323...  (on multiplie par 100 car période = 2 chiffres)
+
+100z - z = 23,232323... - 0,232323...
+99z = 23
+
+z = 23/99
+```
+
+### ✅ Résultat
+
+```
+0,232323... = 23/99
+```
+
+---
+
+## Récapitulatif de la méthode
+
+1. **Identifier la période** (les chiffres qui se répètent)
+2. **Multiplier par 10^n** (n = longueur de la période)
+3. **Soustraire** l'équation originale pour éliminer la partie périodique
+4. **Résoudre** l'équation pour trouver x
+5. **Simplifier** la fraction si possible
+
+---
+
+## Exercice pratique
+
+Essaie de transformer ces nombres en fractions :
+
+- [ ] 0,777...
+- [ ] 0,454545...
+- [ ] 2,666...
+
+<details>
+<summary>Voir les solutions</summary>
+
+### 0,777...
+```
+x = 0,777...
+10x = 7,777...
+9x = 7
+x = 7/9 ✓
+```
+
+### 0,454545...
+```
+y = 0,454545...
+100y = 45,454545...
+99y = 45
+y = 45/99 = 5/11 ✓
+```
+
+### 2,666...
+```
+z = 2,666...
+10z = 26,666...
+9z = 24
+z = 24/9 = 8/3 ✓
+```
+
+</details>
+
+---
+
+**💡 Astuce :** Cette technique fonctionne pour **tous** les nombres périodiques ! C'est une preuve que tout nombre périodique est un nombre rationnel.
 
 
 ### Méthode générale
