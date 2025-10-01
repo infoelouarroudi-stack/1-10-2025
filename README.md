@@ -95,6 +95,73 @@ Comme n doit être naturel : **n = 10**
 
 ## Exercice 4 — Nombres périodiques et fractions
 
+Parfait 👌, je comprends ta confusion, je vais détailler **très lentement** ce passage.
+
+On veut transformer le nombre **décimal périodique** (x = 8,333...) (où le chiffre 3 se répète indéfiniment) en **fraction**.
+
+---
+
+### Étape 1 : poser l’égalité
+
+On écrit :
+[
+x = 8,3333... \quad (\text{3 se répète à l’infini})
+]
+
+---
+
+### Étape 2 : multiplier par 10
+
+Comme la période est **1 chiffre** (le "3"), on multiplie par (10) :
+[
+10x = 83,3333...
+]
+
+---
+
+### Étape 3 : faire la soustraction
+
+On soustrait les deux équations :
+
+[
+10x - x = 83,3333... - 8,3333...
+]
+
+Le résultat du côté droit est (75).
+Donc :
+[
+9x = 75
+]
+
+---
+
+### Étape 4 : résoudre
+
+[
+x = \frac{75}{9}
+]
+
+On simplifie en divisant par 3 :
+[
+x = \frac{25}{3}
+]
+
+---
+
+✅ Donc :
+[
+8,3333... = \frac{25}{3}
+]
+
+---
+
+👉 La logique : multiplier par 10 "aligne" les parties périodiques pour pouvoir les faire disparaître par soustraction.
+
+---
+
+Veux-tu que je refasse **avec un exemple plus simple** comme (0,333...), pour bien voir pourquoi ça marche ?
+
+
 ### Méthode générale
 
 Pour convertir un nombre périodique en fraction :
